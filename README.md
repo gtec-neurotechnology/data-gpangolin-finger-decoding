@@ -38,8 +38,6 @@ The `.mat` files are not stored in the git repository itself. They are distribut
 1. Go to the **Releases** page of this repository and open the release of the subject you are interested in (see the table below).
 2. Download the ZIP file of that subject (e.g., `S1.zip`) from the release assets.
 3. Extract it. Each ZIP contains one folder named after the subject, so extracting several ZIPs into the same directory yields `S1/`, `S2/`, ….
-4. *(Optional)* Verify the download with the SHA-256 checksum listed in the release notes.
-
 | Subject | Handedness | Release | File |
 |---|---|---|---|
 | S1 | left | [S1-v1.0.0](../../releases/tag/S1-v1.0.0) | `S1.zip` |
